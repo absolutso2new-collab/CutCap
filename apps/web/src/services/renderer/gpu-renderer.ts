@@ -2,7 +2,7 @@ import {
 	applyEffectPasses,
 	applyMaskFeather as applyMaskFeatherWasm,
 	initializeGpu,
-} from "cutcap-wasm";
+} from "opencut-wasm";
 import type { EffectPass, EffectUniformValue } from "@/effects/types";
 
 let gpuAvailable = false;

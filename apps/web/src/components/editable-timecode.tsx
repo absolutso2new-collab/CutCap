@@ -5,7 +5,7 @@ import {
 	formatTimecode,
 	type FrameRate,
 	type TimeCodeFormat,
-} from "cutcap-wasm";
+} from "opencut-wasm";
 import { cn } from "@/utils/ui";
 import {
 	parseMediaTimecode,
