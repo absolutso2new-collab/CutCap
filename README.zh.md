@@ -10,6 +10,10 @@
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文** · [Español](README.es.md)
 
+<br>
+
+<img src="docs/tour.gif" width="880" alt="CutCap preview">
+
 </div>
 
 ---

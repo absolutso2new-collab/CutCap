@@ -14,6 +14,10 @@
 [![Telemetry](https://img.shields.io/badge/телеметрия-0%25-111111?style=flat-square)](#возможности)
 [![Stack](https://img.shields.io/badge/стек-Rust%20%2B%20WebGPU%20%2B%20Next.js-38bdf8?style=flat-square)](#быстрый-запуск)
 
+<br>
+
+<img src="docs/tour.gif" width="880" alt="CutCap preview">
+
 </div>
 
 ---

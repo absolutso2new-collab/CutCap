@@ -14,6 +14,10 @@ Free, privacy-first open-source video editor — **local rendering, multi-track 
 [![Telemetry](https://img.shields.io/badge/telemetry-zero-111111?style=flat-square)](#features)
 [![Stack](https://img.shields.io/badge/core-Rust%20%2B%20WebGPU%20%2B%20Next.js-38bdf8?style=flat-square)](#quick-start)
 
+<br>
+
+<img src="docs/tour.gif" width="880" alt="CutCap preview">
+
 </div>
 
 ---

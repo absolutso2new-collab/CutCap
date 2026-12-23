@@ -196,6 +196,21 @@ export async function GET(request: NextRequest) {
 			);
 		}
 
+		if (!webEnv.FREESOUND_API_KEY) {
+			return NextResponse.json({
+				count: 0,
+				next: null,
+				previous: null,
+				results: [],
+				query: query || undefined,
+				type: type || "effects",
+				page,
+				pageSize,
+				sort,
+				minRating: min_rating,
+			});
+		}
+
 		const baseUrl = "https://freesound.org/apiv2/search/text/";
 
 		const sortParam = buildSortParameter({ query, sort });

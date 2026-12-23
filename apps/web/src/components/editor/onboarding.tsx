@@ -68,7 +68,7 @@ export function Onboarding() {
 						<div className="space-y-3">
 							<Title title={getStepTitle()} />
 							<Description
-								description={`Join our [Discord](${SOCIAL_LINKS.discord}), chat with cool people and share feedback to help make CutCap the best editor ever.`}
+								description={`Check out the source code and share feedback on [GitHub](${SOCIAL_LINKS.github}) to help make CutCap even better.`}
 							/>
 						</div>
 						<NextButton onClick={handleClose}>Finish</NextButton>

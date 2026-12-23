@@ -10,6 +10,10 @@ Editor de video gratuito y privado de código abierto — **renderizado local, l
 
 [English](README.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · **Español**
 
+<br>
+
+<img src="docs/tour.gif" width="880" alt="CutCap preview">
+
 </div>
 
 ---
